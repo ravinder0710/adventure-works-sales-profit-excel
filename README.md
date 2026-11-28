@@ -1,5 +1,6 @@
-# 🛒 Global Retail Sales & Profit Intelligence Dashboard (AdventureWorks DW)
-### Enterprise Relational Data Modeling & Financial BI in Microsoft Excel | Power Query • Power Pivot • DAX • Star Schema
+# 🛒 AdventureWorks Autonomous Dead-Stock Audit & Margin Intelligence (xVelocity DW)
+### Zero-VLOOKUP Columnar Star Schema • 73.9% Unsold Inventory Isolation • $126.3M Profit Optimization
+**Stack:** Microsoft Excel (Power Pivot) · xVelocity In-Memory Engine · Power Query (M) · DAX · Star Schema
 
 [![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
 [![Power Pivot](https://img.shields.io/badge/Power_Pivot-xVelocity_In--Memory-green?style=for-the-badge)](https://support.microsoft.com/en-us/office/power-pivot-overview-and-learning-f3cacf4b-7e18-4e8c-8e39-2a91289196b0)
@@ -9,10 +10,12 @@
 
 ---
 
-## 📌 Executive Summary
-In global retail and e-commerce enterprises, managing multi-tier product catalogs, monitoring gross profit margins, and identifying inventory deadweight are essential for maintaining healthy cash flows and capital efficiency. Traditional spreadsheet reporting often relies on slow, denormalized flat sheets with fragile `VLOOKUP` formulas that cause workbook crashes and severe maintenance overhead.
+## 📌 Executive Summary & Business ROI
+Traditional retail spreadsheets collapse under multi-table scale and never tell merchandisers where capital is silently trapped in warehouses. Engineered inside **Excel's Power Pivot xVelocity columnar engine (zero VLOOKUPs)**, this platform audits **60,400 orders ($307.09M revenue / $126.29M profit)** as an automated inventory & margin decision engine:
 
-This project delivers an enterprise-grade **Global Retail Sales & Profitability Intelligence Solution** built entirely inside **Microsoft Excel using Power Query, Power Pivot, and DAX**. Analyzing **60,400 sales transactions generating $307.09M in revenue and $126.29M in profit (41.1% margin)** across 18,484 customers, this system uncovered that **448 of 606 catalog products (73.9%) were completely unsold dead inventory**, while the **50+ age cohort drove 53.56% ($67.65M) of total enterprise profit**.
+- 🚨 **Proactive Problem Detection**: Automatically flags **448 out of 606 catalog SKUs (73.9%) as 100% unsold dead inventory**, while proving **95.43% ($120.52M) of profits** rely on items priced >$150 and **53.56% ($67.65M)** comes from the overlooked **50+ age cohort**.
+- 🤖 **Automated Decision-Support Workflow**: Replaces fragile manual sheets with a 5-dimension **Star Schema + automated Power Query M-code ETL** and DAX catalog-audit measures (`[All Products] - [Sold Products]`) computing dynamic price-tier elasticity and weekday demand skew (72% weekday profit).
+- 💰 **Measured Business ROI**: Gives retail buyers an actionable SKU liquidation & catalog-rationalization list for **448 dormant products** while redirecting ad spend toward the high-ROI **50+ affluent segment ($67.65M profit engine)**.
 
 ---
 
