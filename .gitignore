@@ -40,3 +40,6 @@ $RECYCLE.BIN/
 # --- IDE & Editor Settings ---
 .vscode/
 .idea/
+
+# Ignore duplicate raw screenshot folders
+screenshots/
