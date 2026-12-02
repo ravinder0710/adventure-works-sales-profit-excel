@@ -1,35 +1,35 @@
-# 🛒 AdventureWorks Autonomous Dead-Stock Audit & Margin Intelligence (xVelocity DW)
-### Zero-VLOOKUP Columnar Star Schema • 73.9% Unsold Inventory Isolation • $126.3M Profit Optimization
-**Stack:** Microsoft Excel (Power Pivot) · xVelocity In-Memory Engine · Power Query (M) · DAX · Star Schema
+﻿# ðŸ›’ Global Retail Sales & Profit Analysis (AdventureWorks DW)
+### Interactive Excel Star Schema â€¢ Power Pivot & DAX Measures â€¢ Macro-Enabled Filter Reset â€¢ SKU Gap Analysis
+**Stack:** Advanced Excel Â· Power Pivot (xVelocity) Â· DAX Â· Power Query (M) Â· Macros/VBA Â· Gap Analysis
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/adventure-project.html)
 [![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
 [![Power Pivot](https://img.shields.io/badge/Power_Pivot-xVelocity_In--Memory-green?style=for-the-badge)](https://support.microsoft.com/en-us/office/power-pivot-overview-and-learning-f3cacf4b-7e18-4e8c-8e39-2a91289196b0)
 [![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
 [![Power Query](https://img.shields.io/badge/Power_Query-M_Code_ETL-yellow?style=for-the-badge)]()
-[![Domain](https://img.shields.io/badge/Domain-Retail_E--Commerce_&_Merchandising-blue?style=for-the-badge)]()
 
 ---
 
-## 📌 Executive Summary & Business ROI
-Traditional retail spreadsheets collapse under multi-table scale and never tell merchandisers where capital is silently trapped in warehouses. Engineered inside **Excel's Power Pivot xVelocity columnar engine (zero VLOOKUPs)**, this platform audits **60,400 orders ($307.09M revenue / $126.29M profit)** as an automated inventory & margin decision engine:
+## ðŸ“Œ Executive Summary & Business Impact
+Addressed limited visibility into sales trends, profitability, and underperforming SKUs across **6 global markets (60K+ / 60,400 orders)** by building an interactive Excel dashboard using **Power Pivot, DAX, and Power Query**:
 
-- 🚨 **Proactive Problem Detection**: Automatically flags **448 out of 606 catalog SKUs (73.9%) as 100% unsold dead inventory**, while proving **95.43% ($120.52M) of profits** rely on items priced >$150 and **53.56% ($67.65M)** comes from the overlooked **50+ age cohort**.
-- 🤖 **Automated Decision-Support Workflow**: Replaces fragile manual sheets with a 5-dimension **Star Schema + automated Power Query M-code ETL** and DAX catalog-audit measures (`[All Products] - [Sold Products]`) computing dynamic price-tier elasticity and weekday demand skew (72% weekday profit).
-- 💰 **Measured Business ROI**: Gives retail buyers an actionable SKU liquidation & catalog-rationalization list for **448 dormant products** while redirecting ad spend toward the high-ROI **50+ affluent segment ($67.65M profit engine)**.
+- ðŸ” **SKU Gap Analysis**: Analysed **$307M ($307.09M) revenue and $126.29M operating profit (41% / 41.1% margin)**, identifying **448 zero-sales products out of 606 (73.9%)** for portfolio review while uncovering 95.43% profit reliance on >$150 items and 53.56% ($67.65M) from the 50+ age cohort.
+- âš™ï¸ **Zero-VLOOKUP Architecture & VBA Automation**: Replaced manual VLOOKUP sheets with a 5-dimension **Star Schema in Power Pivot (xVelocity)**, automated **Power Query (M)** transformations, DAX catalog-audit measures (`[All Products] - [Sold Products]`), and a **macro-enabled filter reset**.
+- ðŸ’° **Commercial Recommendations**: Provides retail buyers an actionable SKU rationalization list for **448 zero-sales products** and guides marketing spend toward high-margin **50+ affluent buyers** and weekday demand windows (72% weekday profit).
 
 ---
 
-## 🖥️ Executive Dashboard Previews
+## ðŸ–¥ï¸ Executive Dashboard Previews
 
-### 1️⃣ Time Analysis Dashboard
+### 1ï¸âƒ£ Time Analysis Dashboard
 ![Time Analysis Dashboard](dashboard_time_analysis.png)
 
-### 2️⃣ Details Analysis & Deep-Dive Dashboard
+### 2ï¸âƒ£ Details Analysis & Deep-Dive Dashboard
 ![Details Analysis Dashboard](dashboard_details_view.png)
 
 ---
 
-## 🎯 Business Problem & Core Objectives
+## ðŸŽ¯ Business Problem & Core Objectives
 1. **Relational Enterprise Modeling:** Avoid denormalized single-sheet data dumping by building a clean star-schema relational model with one-to-many relationships inside Power Pivot.
 2. **Catalog & Inventory Diagnostic:** Audit catalog performance to distinguish active revenue-generating SKUs from stagnant dead inventory.
 3. **Temporal & Seasonal Profitability:** Analyze profit volatility across years, quarters, months, and weekday vs. weekend shopping cycles.
@@ -38,7 +38,7 @@ Traditional retail spreadsheets collapse under multi-table scale and never tell 
 
 ---
 
-## 📊 Core Financial & Retail KPI Snapshot
+## ðŸ“Š Core Financial & Retail KPI Snapshot
 
 | Metric Category | Key Performance Indicator (KPI) | Portfolio Result | Business Context / Finding |
 | :--- | :--- | :--- | :--- |
@@ -50,15 +50,15 @@ Traditional retail spreadsheets collapse under multi-table scale and never tell 
 | **Order Scale** | Total Order Quantity | **631,920 units** | Total physical units shipped |
 | **Catalog Health** | Total Catalog Products | **606 items** | Full active catalog |
 | **Active SKUs** | Sold Products | **158 products (26.1%)** | Active revenue drivers |
-| **Dead Stock** | **Unsold Products (Dead Inventory)** | **448 products (73.9%)** | ⚠️ Severe inventory capital lockup |
+| **Dead Stock** | **Unsold Products (Dead Inventory)** | **448 products (73.9%)** | âš ï¸ Severe inventory capital lockup |
 | **Customer Scale**| Total Active Customers | **18,484 accounts** | Average customer age: 47 years |
-| **Key Demographic**| **50+ Age Group Profit Contribution** | **53.56% ($67.65M)** | 🎯 Primary high-margin customer persona |
+| **Key Demographic**| **50+ Age Group Profit Contribution** | **53.56% ($67.65M)** | ðŸŽ¯ Primary high-margin customer persona |
 | **Top Territories**| **United States & Australia** | **62.74% of Profit** | US ($41M) and Australia ($39M) dominant |
 | **Pricing Skew** | **Expensive Products (> $150)** | **95.43% ($120.52M)** | Luxury/high-ticket equipment dependency |
 
 ---
 
-## 🏗️ Data Architecture & Power Pivot Star Schema
+## ðŸ—ï¸ Data Architecture & Power Pivot Star Schema
 
 The analytical model was engineered inside **Excel's Power Pivot xVelocity In-Memory Engine**:
 
@@ -90,7 +90,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Advanced DAX Formulations & Formulas
+## ðŸ› ï¸ Advanced DAX Formulations & Formulas
 
 ### 1. Catalog Dead Stock / Unsold Products Measure
 ```dax
@@ -113,11 +113,11 @@ Unsold Products = [All Products] - [Sold Products]
 
 ---
 
-## 📈 Dashboard Architecture & Visual Walkthrough
+## ðŸ“ˆ Dashboard Architecture & Visual Walkthrough
 
 *(Screenshots captured from live implementation in Microsoft Excel)*
 
-### 1. Dashboard 1 — Time Analysis View
+### 1. Dashboard 1 â€” Time Analysis View
 - **Top Executive Ribbon:** 3D Neumorphic KPI cards featuring Total Qty (448), Total COGS ($180.80M), Total Revenue ($307.09M), Total Profit ($126.29M), Profit Margin (41.1%), and #Transactions (60.40K).
 - **Monthly Spline Trend:** Monthly profit line showing summer and holiday surges (*In 2005 May, Jun & Dec collectively accounted for 31.9% of Total Profit*).
 - **Weekday vs. Weekend Donut:** Weekdays contribute **72.0% ($90.94M)** vs. Weekend **28.0% ($35.35M)**.
@@ -127,7 +127,7 @@ Unsold Products = [All Products] - [Sold Products]
 
 ---
 
-### 2. Dashboard 2 — Details Analysis View
+### 2. Dashboard 2 â€” Details Analysis View
 - **Top-5 Profitable Products:** Mountain-200 variants driving **24.8% of product profit** ($31.27M).
 - **Color Profitability:** Black ($39.16M), Red ($31.59M), and Silver ($23.92M) leading.
 - **Product Pricing Types:** Expensive (> $150) generating **95.43% ($120.52M)** of profit vs. Budget items ($5.77M).
@@ -138,7 +138,7 @@ Unsold Products = [All Products] - [Sold Products]
 
 ---
 
-## 💡 Key Business & Operational Insights
+## ðŸ’¡ Key Business & Operational Insights
 1. **The Dead Stock Crisis (73.9% Unsold):** Out of 606 catalog products, **448 items recorded zero historical sales**. The business is incurring massive warehouse holding costs on dead inventory.
 2. **The 50+ Age Demographic Goldmine:** While sports marketing traditionally targets youth, customers aged **50 and older contributed over half of total profit (53.56%)**, driven by disposable income for high-end cycling.
 3. **Mid-Week Purchasing Dominance:** Weekdays account for **72.0% of total profit** ($90.94M), with Thursday ($18.81M) and Wednesday ($18.22M) leading as peak ordering days.
@@ -146,33 +146,33 @@ Unsold Products = [All Products] - [Sold Products]
 
 ---
 
-## 🎯 Strategic Business Recommendations
+## ðŸŽ¯ Strategic Business Recommendations
 - **Catalog Rationalization & Dead Stock Clearance:** Liquidate the 448 unsold products through bundled discount promotions and de-list chronic non-performers to free up capital.
-- **Targeted Marketing to Mature Affluent Cohorts:** Direct digital ad spend toward professionals aged 45–60 highlighting ergonomics, endurance, and premium engineering.
+- **Targeted Marketing to Mature Affluent Cohorts:** Direct digital ad spend toward professionals aged 45â€“60 highlighting ergonomics, endurance, and premium engineering.
 - **Supply Chain Focus on Top 3 Colors:** Streamline manufacturing around Black, Red, and Silver frames while reducing inventory holding in slow-moving multi/white colors.
-- **Weekday Flash Promotions:** Launch targeted corporate email campaigns on Tuesday–Thursday mornings to capture the 72% weekday purchasing traffic.
+- **Weekday Flash Promotions:** Launch targeted corporate email campaigns on Tuesdayâ€“Thursday mornings to capture the 72% weekday purchasing traffic.
 
 ---
 
-## 📂 Repository Structure
+## ðŸ“‚ Repository Structure
 ```text
 adventure-works-sales-profit-excel/
-│
-├── Adventure_Excel_Dashboard.xlsm                               # Interactive Excel dashboard with Power Pivot & in-memory DAX model
-├── Adventure_Works_Sales_Profit_Analysis_Professional_Report_v2.docx # In-depth 20+ page executive business report & KPI documentation
-│
-├── data_architecture_pipeline.png                               # Power Pivot In-Memory xVelocity Dimensional Architecture
-├── dashboard_time_analysis.png                                  # View 1: Time Analysis Dashboard ($307M Revenue & Seasonal Trends)
-├── dashboard_details_view.png                                   # View 2: Details Analysis Dashboard (50+ Age Cohort & Product Profitability)
-│
-├── requirements.txt                                             # Software prerequisites & Excel Power Pivot specifications
-├── .gitignore                                                   # Ignores Excel lock files (~$*) and temporary caches
-└── README.md                                                    # Master project pitch deck & executive summary
+â”‚
+â”œâ”€â”€ Adventure_Excel_Dashboard.xlsm                               # Interactive Excel dashboard with Power Pivot & in-memory DAX model
+â”œâ”€â”€ Adventure_Works_Sales_Profit_Analysis_Professional_Report_v2.docx # In-depth 20+ page executive business report & KPI documentation
+â”‚
+â”œâ”€â”€ data_architecture_pipeline.png                               # Power Pivot In-Memory xVelocity Dimensional Architecture
+â”œâ”€â”€ dashboard_time_analysis.png                                  # View 1: Time Analysis Dashboard ($307M Revenue & Seasonal Trends)
+â”œâ”€â”€ dashboard_details_view.png                                   # View 2: Details Analysis Dashboard (50+ Age Cohort & Product Profitability)
+â”‚
+â”œâ”€â”€ requirements.txt                                             # Software prerequisites & Excel Power Pivot specifications
+â”œâ”€â”€ .gitignore                                                   # Ignores Excel lock files (~$*) and temporary caches
+â””â”€â”€ README.md                                                    # Master project pitch deck & executive summary
 ```
 
 ---
 
-## 🚀 How to Run & Replicate
+## ðŸš€ How to Run & Replicate
 1. **Clone the Repository:**
    ```bash
    git clone https://github.com/ravinder0710/adventure-works-sales-profit-excel.git
@@ -181,16 +181,17 @@ adventure-works-sales-profit-excel/
 2. **Open the Excel Dashboard:**
    - Launch **Microsoft Excel 2019 / 2021 / Microsoft 365** (64-bit recommended).
    - Ensure **Power Pivot** is enabled (`File > Options > Add-ins > COM Add-ins > Microsoft Power Pivot for Excel`).
-   - Open `/dashboard/Adventure_Works_Sales_Analysis.xlsx`.
+   - Open `Adventure_Excel_Dashboard.xlsm`.
 3. **Explore Interactivity:**
    - Use the **[Time Analysis]** and **[Details Dashboard]** buttons to toggle views.
    - Use the **[Clear Filter]** button to reset slicers.
 
 ---
 
-## 👨‍💼 Author & Contact
+## ðŸ‘¨â€ðŸ’¼ Author & Contact
 **Ravinder Gupta**  
-*Data Analyst | Business Intelligence & Advanced Excel Specialist*  
-- 📍 **Location:** Gurugram (Delhi-NCR), India  
-- 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
-- 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
+*Independent Analytics Consultant | Data & BI Analyst*  
+- ðŸ“ **Location:** Gurugram (Delhi-NCR), India  
+- ðŸŒ **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
+- ðŸ“§ **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
+- ðŸ™ **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
